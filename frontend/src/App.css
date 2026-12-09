@@ -1,0 +1,925 @@
+
+:root {
+  --green: #244d35;
+  --green-dark: #173523;
+  --light-green: #eaf1e9;
+  --orange: #e5a044;
+  --text: #202820;
+  --muted: #727b73;
+  --border: #e6e9e5;
+}
+
+.navbar {
+  height: 78px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--green);
+  font-family: Outfit, sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.logo small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: var(--green);
+}
+
+.nav-button,
+.primary-button {
+  background: var(--green);
+  color: white !important;
+  padding: 12px 22px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition: 0.2s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+  background: var(--green-dark);
+  transform: translateY(-2px);
+}
+
+.mobile-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--green);
+}
+
+/* Hero */
+
+.hero {
+  min-height: 620px;
+  background:
+    linear-gradient(90deg, rgba(9,25,17,0.78), rgba(9,25,17,0.16)),
+    url('/images/hero-nepal.jpg') center 55% / cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #e9c58f;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-family: Outfit, sans-serif;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.12;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  color: #e9c58f;
+}
+
+.hero p {
+  max-width: 530px;
+  color: #f0f0ed;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.primary-button {
+  font-weight: 700;
+  border: none;
+}
+
+/* Section headings */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-heading > span,
+.about-content > span,
+.modal-heading > span {
+  color: var(--green);
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.section-heading h2,
+.about-content h2 {
+  font-family: Outfit, sans-serif;
+  font-size: clamp(30px, 4vw, 43px);
+  margin: 9px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+/* Bikes */
+
+.bikes-section {
+  padding: 90px 7%;
+  background: #fafbf9;
+}
+
+.bike-category-section {
+  margin-bottom: 55px;
+}
+
+.category-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 13px;
+}
+
+.category-heading h3 {
+  font-family: Outfit, sans-serif;
+  font-size: 25px;
+}
+
+.category-heading span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.bike-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.bike-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.25s;
+}
+
+.bike-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.bike-image {
+  height: 260px;
+  position: relative;
+  overflow: hidden;
+  background: #f0f1ed;
+}
+
+.bike-image img {
+  height: 100%;
+  transition: transform 0.4s;
+}
+
+.bike-card:hover .bike-image img {
+  transform: scale(1.04);
+}
+
+.bike-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: white;
+  color: var(--green);
+  border-radius: 4px;
+  padding: 6px 11px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.bike-content {
+  padding: 22px;
+}
+
+.bike-content h3 {
+  font-family: Outfit, sans-serif;
+  font-size: 22px;
+}
+
+.bike-description {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 7px 0 18px;
+}
+
+.bike-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.bike-specs span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.bike-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 17px;
+}
+
+.bike-price strong {
+  color: var(--green);
+  font-size: 19px;
+}
+
+.bike-price small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.bike-card-footer button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 11px 15px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.bike-card-footer button:hover,
+.submit-booking:hover {
+  background: var(--green-dark);
+}
+
+/* About */
+
+.about-section {
+  padding: 90px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-content h2 {
+  max-width: 480px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+.about-content .primary-button {
+  margin-top: 12px;
+}
+
+.about-image {
+  height: 390px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.about-image img {
+  height: 100%;
+}
+
+/* Contact */
+
+.contact-section {
+  background: var(--light-green);
+  padding: 85px 8%;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.contact-card {
+  background: white;
+  padding: 28px 18px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.contact-card > svg {
+  color: var(--green);
+  width: 27px;
+  height: 27px;
+  margin: 0 auto 13px;
+}
+
+.contact-card h3 {
+  font-family: Outfit, sans-serif;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.contact-card p,
+.contact-card a {
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+  color: var(--green);
+}
+
+/* Footer */
+
+.footer {
+  background: #172c20;
+  color: white;
+  text-align: center;
+  padding: 38px 20px;
+}
+
+.footer h3 {
+  font-family: Outfit, sans-serif;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.footer p {
+  color: #c4d0c5;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+/* Booking modal */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.booking-modal {
+  background: white;
+  width: 100%;
+  max-width: 580px;
+  max-height: 92vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  padding: 32px;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  border: none;
+  background: #f0f2ef;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+}
+
+.modal-heading {
+  padding-right: 30px;
+}
+
+.modal-heading h2 {
+  font-family: Outfit, sans-serif;
+  font-size: 27px;
+  margin: 7px 0;
+}
+
+.modal-heading p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.selected-bike {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background: #f5f7f4;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 22px 0;
+}
+
+.selected-bike img {
+  width: 105px;
+  height: 78px;
+  border-radius: 5px;
+}
+
+.selected-bike strong {
+  font-family: Outfit, sans-serif;
+}
+
+.selected-bike p,
+.selected-bike span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form h3 {
+  font-family: Outfit, sans-serif;
+  font-size: 17px;
+  margin: 15px 0 12px;
+}
+
+.booking-form label {
+  font-size: 12px;
+  font-weight: 700;
+  margin: 9px 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce1db;
+  border-radius: 5px;
+  outline: none;
+  background: white;
+  color: var(--text);
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: var(--green);
+}
+
+.date-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.date-grid > div {
+  min-width: 0;
+}
+
+.price-summary {
+  background: #f5f7f4;
+  padding: 17px;
+  border-radius: 7px;
+  margin: 22px 0 15px;
+}
+
+.price-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.price-summary span {
+  color: var(--muted);
+}
+
+.price-summary .total-price {
+  border-top: 1px solid #dce1db;
+  padding-top: 13px;
+  margin: 0;
+  font-size: 16px;
+}
+
+.total-price strong {
+  color: var(--green);
+}
+
+.pickup-note,
+.security-note {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.pickup-note svg,
+.security-note svg {
+  flex-shrink: 0;
+  color: var(--green);
+}
+
+.booking-message {
+  background: #fff6e5;
+  color: #79520b;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.submit-booking {
+  width: 100%;
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 5px;
+  font-weight: 700;
+  margin-top: 18px;
+}
+
+.submit-booking:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    gap: 17px;
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-section {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    height: 70px;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: white;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 22px 6%;
+    gap: 18px;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-button {
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 550px;
+    padding: 55px 7%;
+    background-position: center;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .bikes-section,
+  .contact-section {
+    padding: 65px 5%;
+  }
+
+  .bike-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bike-image {
+    height: 240px;
+  }
+
+  .about-section {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+  }
+
+  .about-image {
+    height: 260px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-modal {
+    padding: 24px 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .date-grid {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .bike-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+/* Bike Image Container */
+.bike-image-container {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+}
+
+.bike-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.bike-card:hover .bike-image {
+  transform: scale(1.05);
+}
+
+/* Availability Badge */
+.availability-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+
+  background: #15803d;
+  color: white;
+
+  padding: 7px 12px;
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.availability-badge.unavailable {
+  background: #dc2626;
+}
+
+/* Bike Specifications */
+.bike-specifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 18px 0;
+}
+
+.bike-specifications div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* Bike Card Bottom */
+.bike-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.bike-price h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.bike-price span {
+  font-size: 12px;
+  color: #777;
+}
+
+/* Disabled Rent Button */
+.rent-button:disabled {
+  background: #999;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+
+/* =====================================
+   RENTAL DATE SEARCH
+===================================== */
+
+.rental-search {
+  max-width: 850px;
+  margin: 35px auto 50px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.rental-search-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.rental-search-heading > svg {
+  color: #d97706;
+  flex-shrink: 0;
+}
+
+.rental-search-heading h3 {
+  margin: 0 0 5px;
+  font-size: 19px;
+}
+
+.rental-search-heading p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.rental-search-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.rental-date-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rental-date-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.rental-date-field input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  background: #ffffff;
+}
+
+.rental-date-field input:focus {
+  outline: none;
+  border-color: #d97706;
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.12);
+}
+
+.rental-date-field input:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
+
+.rental-search-result {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f0fdf4;
+  color: #166534;
+  font-size: 14px;
+}
+
+.rental-search-result svg {
+  margin-right: 5px;
+}
+
+.rental-search-hint,
+.rental-search-error {
+  margin: 14px 0 0;
+  font-size: 14px;
+}
+
+.rental-search-hint {
+  color: #6b7280;
+}
+
+.rental-search-error {
+  color: #dc2626;
+}
+
+.selected-rental-dates {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  margin: 15px 0;
+  border-radius: 8px;
+  background: #f9fafb;
+  color: #374151;
+  font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+  .rental-search {
+    margin: 25px 15px 35px;
+    padding: 18px;
+  }
+
+  .rental-search-fields {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .rental-search-heading h3 {
+    font-size: 17px;
+  }
+}
